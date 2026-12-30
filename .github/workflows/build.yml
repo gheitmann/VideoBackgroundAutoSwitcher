@@ -160,7 +160,7 @@ jobs:
         with:
           name: VBAS MPE1
           path: |
-            ${{ github.workspace }}\MPEI\Release\VideoBackgroundAutoSwitcher-*.mpe1
+            ${{ github.workspace }}\MPEI\VideoBackgroundAutoSwitcher-*.mpe1
           retention-days: ${{ inputs.retention-build || 90 }}
           if-no-files-found: error
 
