@@ -183,6 +183,10 @@ Click Next to continue or Cancel to exit Setup.</Value>
   </UniqueFileList>
   <ProjectSettings>
     <FolderGroups />
+    <ProjectFilename>VideoBackgroundAutoSwitcher.xmp2</ProjectFilename>
+    <UpdatePath1>VideoBackgroundAutoSwitcher_update.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
   </ProjectSettings>
   <IsSkin>false</IsSkin>
 </PackageClass>
