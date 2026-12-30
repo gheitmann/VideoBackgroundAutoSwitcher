@@ -35,11 +35,11 @@
   <ItemGroup>
     <Reference Include="Common.Utils">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
+      <HintPath>..\Externals\Common.Utils.dll</HintPath>
     </Reference>
     <Reference Include="Core">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath>
+      <HintPath>..\Externals\Core.dll</HintPath>
     </Reference>
     <Reference Include="System.Windows.Forms" />
     <Compile Include="AssemblyInfo.cs" />
@@ -47,7 +47,7 @@
     <Compile Include="VideoBackgroundAutoSwitcher\VideoBackgroundAutoSwitcher.cs" />
     <Reference Include="Utils">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath>
+      <HintPath>..\Externals\Utils.dll</HintPath>
     </Reference>
   </ItemGroup>
 </Project>
