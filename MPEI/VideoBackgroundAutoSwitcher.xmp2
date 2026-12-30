@@ -185,18 +185,4 @@ Click Next to continue or Cancel to exit Setup.</Value>
     <FolderGroups />
   </ProjectSettings>
   <IsSkin>false</IsSkin>
-  <GeneralInfo>
-    <Name>Video Background Auto Switcher</Name>
-    <Id>a6311b13-fae8-5ef1-9812-bc7c2cc77804</Id>
-    <Author>MediaPortal Community</Author>
-    <HomePage>https://github.com/gheitmann/VideoBackgroundAutoSwitcher</HomePage>
-    <Version>
-      <Major>1</Major>
-      <Minor>0</Minor>
-      <Build>5</Build>
-      <Revision>1</Revision>
-    </Version>
-    <ExtensionDescription>Automatically switches the video background in MediaPortal.</ExtensionDescription>
-    <DevelopmentStatus>Stable</DevelopmentStatus>
-  </GeneralInfo>
 </PackageClass>
