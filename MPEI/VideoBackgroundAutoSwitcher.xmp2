@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1></Param1>
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\VideoBackgroundAutoSwitcher\bin\Release\VideoBackgroundAutoSwitcher.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a6311b13-fae8-5ef1-9812-bc7c2cc77804}-VideoBackgroundAutoSwitcher.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\process\VideoBackgroundAutoSwitcher.dll</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+<Items>
+      <SectionItem Guid="24a17a50-29b8-46a8-975d-2bf8bc0a869e" Name="Welcome Screen" ConditionGroup="Default" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="02b21c7b-21b6-4eb0-82d0-bf5204c5c5ce" Name="Install Section" ConditionGroup="Default" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="Default" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups>
+          <string>Default</string>
+        </IncludedGroups>
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="2611e10f-778a-4ffe-9a5e-68dc332af56f" Name="Setup Complete" ConditionGroup="Default" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion><Major>1</Major><Minor>39</Minor><Build>0</Build><Revision>0</Revision></MinVersion>
+        <MaxVersion><Major>1</Major><Minor>99</Minor><Build>0</Build><Revision>0</Revision></MaxVersion>
+        <WarnOnly>false</WarnOnly>
+        <Message>requires MediaPortal 1.39 or higher.</Message>
+        <Name>MediaPortal</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items />
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>VideoBackgroundAutoSwitcher</Name>
+    <Id>7c3f9d21-4b6e-4a11-9d3e-5f8a2c6b1e04</Id>
+    <Author>Leo (Port: gheitmann)</Author>
+    <HomePage>https://github.com/Mediaportal-Plugin-Team/VideoBackgroundAutoSwitcher</HomePage>
+    <ForumPage>https://forum.team-mediaportal.com/</ForumPage>
+    <UpdateUrl />
+    <Version>
+      <Major>1</Major>
+      <Minor>0</Minor>
+      <Build>5</Build>
+      <Revision>1</Revision>
+    </Version>
+    <ExtensionDescription>Schaltet den Video-Hintergrund beim Abspielen automatisch um (Prozess-Plugin fuer MediaPortal 1.39, x86 und x64).</ExtensionDescription>
+    <VersionDescription />
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation>https://github.com/Mediaportal-Plugin-Team/VideoBackgroundAutoSwitcher</OnlineLocation>
+    <ReleaseDate>2026-12-14T00:00:00</ReleaseDate>
+    <Tags />
+    <PlatformCompatibility>AnyCPU</PlatformCompatibility>
+    <Location />
+    <Params>
+      <Items>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>no</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1></Param1>
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\VideoBackgroundAutoSwitcher\bin\Release\VideoBackgroundAutoSwitcher.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a6311b13-fae8-5ef1-9812-bc7c2cc77804}-VideoBackgroundAutoSwitcher.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\process\VideoBackgroundAutoSwitcher.dll</DestinationFilename>
+            </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+  <GeneralInfo>
+    <Name>Video Background Auto Switcher</Name>
+    <Id>a6311b13-fae8-5ef1-9812-bc7c2cc77804</Id>
+    <Author>MediaPortal Community</Author>
+    <HomePage>https://github.com/gheitmann/VideoBackgroundAutoSwitcher</HomePage>
+    <Version>
+      <Major>1</Major>
+      <Minor>0</Minor>
+      <Build>5</Build>
+      <Revision>1</Revision>
+    </Version>
+    <ExtensionDescription>Automatically switches the video background in MediaPortal.</ExtensionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+  </GeneralInfo>
+</PackageClass>
