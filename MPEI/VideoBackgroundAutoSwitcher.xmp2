@@ -145,7 +145,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
     <Author>Leo (Port: gheitmann)</Author>
     <HomePage>https://github.com/Mediaportal-Plugin-Team/VideoBackgroundAutoSwitcher</HomePage>
     <ForumPage>https://forum.team-mediaportal.com/</ForumPage>
-    <UpdateUrl />
+    <UpdateUrl>https://raw.githubusercontent.com/gheitmann/VideoBackgroundAutoSwitcher/main/MPEI/update.xml</UpdateUrl>
     <Version>
       <Major>1</Major>
       <Minor>0</Minor>
@@ -155,7 +155,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
     <ExtensionDescription>Schaltet den Video-Hintergrund beim Abspielen automatisch um (Prozess-Plugin fuer MediaPortal 1.39, x86 und x64).</ExtensionDescription>
     <VersionDescription />
     <DevelopmentStatus>Stable</DevelopmentStatus>
-    <OnlineLocation>https://github.com/Mediaportal-Plugin-Team/VideoBackgroundAutoSwitcher</OnlineLocation>
+    <OnlineLocation>https://github.com/gheitmann/VideoBackgroundAutoSwitcher/releases/download/v[Version]/VideoBackgroundAutoSwitcher-[Version].mpe1</OnlineLocation>
     <ReleaseDate>2026-12-14T00:00:00</ReleaseDate>
     <Tags />
     <PlatformCompatibility>AnyCPU</PlatformCompatibility>
