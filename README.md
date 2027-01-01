@@ -1,5 +1,13 @@
 # VideoBackgroundAutoSwitcher
 
+## Original project
+
+- Original repository: https://github.com/DlargeX/Mustayaluca/tree/master/Applications/VideoBackgroundAutoSwitcher
+- Original author(s): DlargeX
+- Licence: GNU GPL v3 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Video background auto switcher plugin for MediaPortal 1.39 (x86 + x64)
 
 Ported to **MediaPortal 1.39** and built for **x86 and x64**. The plugin assembly
